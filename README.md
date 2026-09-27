@@ -3,8 +3,8 @@
 </p>
 
 
-Note: This is not my primary git repository. I use gitea instead.
-If you want to check out my projects, look here: https://git.magnusku.de
+Note: This is not my primary git repository. I use gitea instead.  
+If you want to check out my projects, look here: https://git.magnusku.de/magnus
  
  
 
