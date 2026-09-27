@@ -3,13 +3,8 @@
 </p>
 
 
-I am an amateur coder, with a particular interest in graphics programming and operating systems.
- 
-
-*   I'm based in Germany
-*   I'm currently learning C
-*   I'm open to collaborating on Anything
-*   I mostly use private repos so you dont have to look at my shitty code
+Note: This is not my primary git repository. I use gitea instead.
+If you want to check out my projects, look here: https://git.magnusku.de
  
  
 
